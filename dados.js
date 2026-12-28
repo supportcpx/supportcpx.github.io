@@ -841,7 +841,7 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"CPX Box Dezembro","c":[["exclusivebox_epic-46"]],"g":"62460c9e4f.webp","o":"Contém: uma Pulseira Premium Master, uma placa premium, uma Caixa CPX - Motocicletas (Slackerz Desert 660, Desert 660 VTR, X-TREM 300, X-TREM 300 VTR, Shark X1000 RR, XXR 600 RR, Trojan 1200 ou Trojan 1200 VTR), uma Caixa CPX - Carros Esportivos (Slackerz xyz2 B3T4 CS, xyz2 B3T4 VTR, X34, Godzilla B35, Hachi M13 ou x50) e uma caixa de skin de arma aleatória."}]},
 {"s":"armamentos","t":"Armamentos","p":"","ic":"crosshair","cv":"2d82ebce31.webp","i":[]},
 {"s":"armamentos/pistola","t":"Pistola","p":"armamentos","i":[
-  {"n":"Glock","c":[["WEAPON_COMBATPISTOL"]],"g":"b29d9ab2bd.webp"},
+  {"n":"Glock","c":[["WEAPON_COMBATPISTOL"],["PACKED_WEAPON_COMBATPISTOL_2","Embalada"]],"g":"b29d9ab2bd.webp"},
   {"n":"AMT 380","c":[["WEAPON_SNSPISTOL"]],"g":"c803c48179.webp"},
   {"n":"HK P7M10","c":[["WEAPON_SNSPISTOL_MK2"]],"g":"e55d825936.webp"},
   {"n":"Ati FX45","c":[["WEAPON_HEAVYPISTOL"]],"g":"e5af3424bd.webp"},
@@ -865,9 +865,9 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"TRIZZ","c":[["WEAPON_TRIZZ"],["PACKED_WEAPON_TRIZZ","Embalada"]],"g":"33d056285f.webp"}]},
 {"s":"armamentos/rifle","t":"Rifle","p":"armamentos","i":[
   {"n":"M4A1","c":[["WEAPON_CARBINERIFLE"]],"g":"32aa0ea3ea.webp"},
-  {"n":"M4A4","c":[["WEAPON_CARBINERIFLE_MK2"]],"g":"503072a742.webp"},
+  {"n":"M4A4","c":[["WEAPON_CARBINERIFLE_MK2"],["PACKED_WEAPON_CARBINERIFLE_MK2_2","Embalada"]],"g":"503072a742.webp"},
   {"n":"M16","c":[["WEAPON_TACTICALRIFLE"]],"g":"13a033bd24.webp"},
-  {"n":"FN Scar-L","c":[["WEAPON_SCAR_CPX"]],"g":"44be38606b.webp"},
+  {"n":"FN Scar-L","c":[["WEAPON_SCAR_CPX"],["PACKED_WEAPON_SCAR_CPX","Embalada"]],"g":"44be38606b.webp"},
   {"n":"Sig Sauer 556","c":[["WEAPON_SPECIALCARBINE_MK2"],["PACKED_WEAPON_SPECIALCARBINE_MK2","Embalada"]],"g":"641c7621d8.webp"},
   {"n":"AR-15","c":[["WEAPON_AR15"],["PACKED_WEAPON_AR15","Embalada"]],"g":"f2466116ad.webp"},
   {"n":"G36C","c":[["WEAPON_SPECIALCARBINE"],["PACKED_WEAPON_SPECIALCARBINE","Embalada"]],"g":"05bd08ed72.webp"},
