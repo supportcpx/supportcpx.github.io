@@ -61,6 +61,7 @@ h1{font-weight:400;font-size:clamp(28px,4vw,40px);letter-spacing:-.03em;line-hei
 .cod span{flex:1;min-width:0;overflow-wrap:anywhere;line-height:1.3}.cod .ic{width:15px;height:15px;color:var(--t3)}
 .cod:hover{border-color:var(--linha-f)}.cod:hover .ic{color:var(--t1)}
 .cod.foi{background:var(--ok-s);color:var(--ok)}.cod.foi .ic{color:var(--ok)}
+.cod.curto{min-height:32px;padding:3px 10px;background:none;border-color:var(--linha);color:var(--t2);font-size:13px}.cod.curto:hover{color:var(--t1);border-color:var(--linha-f)}.cod.curto.foi{background:var(--ok-s);color:var(--ok)}
 .rot{font-size:12px;color:var(--t3);margin-bottom:-3px}
 .ver{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--t2);min-height:28px}.ver:hover{color:var(--t1);text-decoration:underline}.ver .ic{width:15px;height:15px}
 .filtro{flex:0 1 280px;height:42px}
@@ -101,5 +102,5 @@ dialog form{display:flex;align-items:center;justify-content:space-between;gap:16
 .menu{position:fixed;inset:10px auto 10px 10px;width:min(300px,86vw);height:auto;margin:0;z-index:40;transform:translateX(-110%);visibility:hidden;transition:transform .2s,visibility .2s}
 .aberto .menu{transform:none;visibility:visible}.aberto .fundo{display:block;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:30}.aberto{overflow:hidden}
 .duas{grid-template-columns:minmax(0,1fr)}.capa{height:130px}kbd{display:none}.menu ul ul a{min-height:40px}}
-@media(max-width:560px){.grade{grid-template-columns:1fr 1fr;gap:10px}.secao{padding:14px;min-height:124px}.itens{grid-template-columns:minmax(0,1fr)}.cod{min-height:44px}.campos{grid-template-columns:minmax(0,1fr)}.painel{padding:16px}.filtro{flex:1 1 100%}.busca{padding:0 14px}}
+@media(max-width:560px){.grade{grid-template-columns:1fr 1fr;gap:10px}.secao{padding:14px;min-height:124px}.itens{grid-template-columns:minmax(0,1fr)}.cod,.cod.curto{min-height:44px}.campos{grid-template-columns:minmax(0,1fr)}.painel{padding:16px}.filtro{flex:1 1 100%}.busca{padding:0 14px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}

@@ -27,14 +27,15 @@ const buscar = (q, lista) => { const p = norm(q).split(/\s+/).filter(Boolean), j
   return lista.filter(x => p.every(w => x.txt.includes(w))).map(x => [nota(x), x]).sort((a, b) => a[0] - b[0]).map(x => x[1]); };
 
 // Peças
-const botaoCod = c => { const b = h('button', { class: 'cod', type: 'button', 'aria-label': 'Copiar código ' + c }, h('span', {}, c), ic('copy'));
+// versão embalada: ícone de caixa na frente do código; o rótulo aparece ao parar o mouse
+const botaoCod = (c, rotulo) => { const b = h('button', { class: 'cod' + (rotulo ? ' curto' : ''), type: 'button', title: rotulo, 'aria-label': 'Copiar código ' + (rotulo ? rotulo + ' ' : '') + c }, rotulo && ic('package'), h('span', {}, c), ic('copy'));
   b.onclick = async () => { if (!await copiar(c, 'Copiado: ' + c)) return; b.classList.add('foi'); b.lastChild.replaceWith(ic('check')); setTimeout(() => { b.classList.remove('foi'); b.lastChild.replaceWith(ic('copy')); }, 1400); }; return b; };
 const cartao = (x, onde) => { const { i } = x, k = i.n.indexOf('•');
   return h('article', { class: 'item' },
     h('div', { class: 'img' }, i.g ? h('img', { src: 'img/' + i.g, alt: '', loading: 'lazy', decoding: 'async' }) : ic('camera')),
     h('div', { class: 'tx' }, h('h3', {}, k > 0 ? [i.n.slice(0, k).trim(), h('span', {}, ' · ' + i.n.slice(k + 1).trim())] : i.n),
       i.o && h('p', {}, i.o), onde && h('a', { class: 'de', href: '#/' + x.c.s }, x.onde),
-      i.c.map(c => [c[1] && h('div', { class: 'rot' }, c[1]), botaoCod(c[0])]),
+      i.c.map(c => c[0] === 'PACKED_' + i.c[0][0] ? botaoCod(c[0], c[1]) : [c[1] && h('div', { class: 'rot' }, c[1]), botaoCod(c[0])]),
       i.f && h('button', { class: 'ver', type: 'button', onclick: () => abrirFoto(i) }, ic('eye'), 'Ver foto do interior'))); };
 const abrirFoto = i => { const d = $('#foto'); d.querySelector('p').textContent = i.n; d.querySelector('img').src = 'img/' + i.f; d.querySelector('img').alt = i.n; d.showModal(); };
 $('#foto').addEventListener('click', e => { if (e.target.id === 'foto') e.target.close(); });
