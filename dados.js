@@ -930,7 +930,7 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"Combustível","c":[["WEAPON_PETROLCAN_AMMO"]],"g":"d281bbdc79.webp"},
   {"n":"Tinta","c":[["WEAPON_FIREEXTINGUISHER_AMMO"]],"g":"3e55b092e3.webp"}]},
 {"s":"armamentos/arma-branca","t":"Arma Branca","p":"armamentos","i":[
-  {"n":"Faca","c":[["WEAPON_SWITCHBLADE"]],"g":"fffb1e510f.webp"},
+  {"n":"Faca","c":[["WEAPON_KNIFE"]],"g":"fffb1e510f.webp"},
   {"n":"Machado","c":[["WEAPON_HATCHET"]],"g":"76c76ebfc8.webp"},
   {"n":"Machado de Batalha","c":[["WEAPON_BATTLEAXE"]],"g":"63c9bb7c66.webp"},
   {"n":"Machado de Pedra","c":[["WEAPON_STONE_HATCHET"]],"g":"d6e6b60745.webp"},
