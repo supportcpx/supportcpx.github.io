@@ -876,7 +876,8 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"AK Compact","c":[["WEAPON_COMPACTRIFLE"],["PACKED_WEAPON_COMPACTRIFLE","Embalada"]],"g":"8b453354e4.webp"},
   {"n":"Steyr AUG","c":[["WEAPON_ASSAULTSMG"],["PACKED_WEAPON_ASSAULTSMG","Embalada"]],"g":"0e3ef4328c.webp"},
   {"n":"MPX","c":[["WEAPON_COMBATPDW"],["PACKED_WEAPON_COMBATPDW","Embalada"]],"g":"2857bea8e1.webp"},
-  {"n":"Uzi","c":[["WEAPON_MICROSMG"],["PACKED_WEAPON_MICROSMG","Embalada"]],"g":"4acd07d74d.webp"}]},
+  {"n":"Uzi","c":[["WEAPON_MICROSMG"],["PACKED_WEAPON_MICROSMG","Embalada"]],"g":"4acd07d74d.webp"},
+  {"n":"TRIZZ","c":[["WEAPON_TRIZZ"],["PACKED_WEAPON_TRIZZ","Embalada"]],"g":"33d056285f.webp"}]},
 {"s":"armamentos/rifle","t":"Rifle","p":"armamentos","i":[
   {"n":"M4A1","c":[["WEAPON_CARBINERIFLE"]],"g":"32aa0ea3ea.webp"},
   {"n":"M4A4","c":[["WEAPON_CARBINERIFLE_MK2"]],"g":"503072a742.webp"},
