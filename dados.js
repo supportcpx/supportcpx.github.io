@@ -937,7 +937,7 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"Facão","c":[["WEAPON_MACHETE"]],"g":"12439b8c90.webp"},
   {"n":"Taco de Golf","c":[["WEAPON_GOLFCLUB"]],"g":"f42a871483.webp"},
   {"n":"Taco de Sinuca","c":[["WEAPON_POOLCUE"]],"g":"a320a6ff97.webp"},
-  {"n":"Bastão de Beisebol","c":[["WEAPON_POOLCUE"]],"g":"0f44a0ef1d.webp"},
+  {"n":"Bastão de Beisebol","c":[["WEAPON_BAT"]],"g":"0f44a0ef1d.webp"},
   {"n":"Cassetete","c":[["WEAPON_NIGHTSTICK"]],"g":"c369a13051.webp"},
   {"n":"Martelo","c":[["WEAPON_HAMMER"]],"g":"0940257a6f.webp"},
   {"n":"Chave Inglesa","c":[["WEAPON_WRENCH"]],"g":"d3c029e2ae.webp"},
