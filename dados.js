@@ -883,10 +883,10 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
 {"s":"armamentos/escopeta","t":"Escopeta","p":"armamentos","i":[
   {"n":"Mossberg 590","c":[["WEAPON_PUMPSHOTGUN"]],"g":"b850e3d0c5.webp"},
   {"n":"Mossberg 590A1","c":[["WEAPON_PUMPSHOTGUN_MK2"]],"g":"884b97d3f7.webp"},
-  {"n":"Mossberg 500","c":[["WEAPON_SAWNOFFSHOTGUN"]],"g":"e0de5c807e.webp"},
-  {"n":"Mossberg 590 • Beanbag","c":[["WEAPON_BEANBAG"]],"g":"b2c5ac5091.webp"}]},
+  {"n":"Mossberg 500","c":[["WEAPON_SAWNOFFSHOTGUN"],["PACKED_WEAPON_SAWNOFFSHOTGUN","Embalada"]],"g":"e0de5c807e.webp"},
+  {"n":"Mossberg 590 • Beanbag","c":[["WEAPON_BEANBAG"],["PACKED_WEAPON_BEANBAG","Embalada"]],"g":"b2c5ac5091.webp"}]},
 {"s":"armamentos/arremessaveis","t":"Arremessáveis","p":"armamentos","i":[
-  {"n":"Granada de Fragmento","c":[["WEAPON_GRENADE"]],"g":"381dee17f2.webp"},
+  {"n":"Granada de Fragmento","c":[["WEAPON_GRENADE"],["PACKED_WEAPON_GRENADE","Embalada"]],"g":"381dee17f2.webp"},
   {"n":"Molotov","c":[["WEAPON_MOLOTOV"]],"g":"e75e5285f3.webp"},
   {"n":"Granada de Fumaça","c":[["WEAPON_BZGAS"]],"g":"1fcdd8ff29.webp"},
   {"n":"Granada de Efeito Moral","c":[["WEAPON_SMOKEGRENADE"]],"g":"3060ed5039.webp"},
