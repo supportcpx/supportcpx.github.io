@@ -141,7 +141,8 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"Slackerz Desert SE VTR","c":[["desertser"]],"g":"b4504d0977.webp"},
   {"n":"Slackerz X-TREM 300 VTR","c":[["xtremr"]],"g":"38c880e3fe.webp"},
   {"n":"Police B VTR","c":[["policeb"]],"g":"2c3338c348.webp"},
-  {"n":"Mini Shark VTR","c":[["minisharkr"]],"g":"183f5ee632.webp"}]},
+  {"n":"Mini Shark VTR","c":[["minisharkr"]],"g":"183f5ee632.webp"},
+  {"n":"Hyper GT VTR","c":[["hypergtr"]]}]},
 {"s":"veiculos/carros-exclusivos","t":"Carros - Exclusivos","p":"veiculos","d":"Categoria com os veículos vendidos de forma exclusiva para os jogadores.","i":[
   {"n":"Slackerz SLCKZ900 • Mercedes GLE","c":[["slckz900"]],"g":"fe2c938a5c.webp"},
   {"n":"Slackerz SLCKZ 63 X • Mercedes GLS63","c":[["slckz63x"]],"g":"98ce6649f3.webp"},
