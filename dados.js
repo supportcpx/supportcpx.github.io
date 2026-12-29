@@ -40,6 +40,7 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"Abovline Fulano • Nissan GTR R34","c":[["abovlinefulano"]],"g":"1d79ce918d.webp"},
   {"n":"Improve • Mitsubishi Lancer Evolution VI","c":[["improve"]],"g":"cf69663a7f.webp"},
   {"n":"Senna • Honda NSX","c":[["senna"]],"g":"a8e9769402.webp"},
+  {"n":"Furia","c":[["furia"]],"g":"6213bf4e33.webp"},
   {"n":"Carretinha CPX","c":[["carretinhacpxfo"]],"g":"d7ed09fc2e.webp"}]},
 {"s":"veiculos/motocicletas-vips","t":"Motocicletas - VIPs","p":"veiculos","d":"Categoria com os veículos disponíveis na concessionária da cidade.","i":[
   {"n":"Slackerz Trojan 1200 • Triumph Tiger 1200","c":[["trojan"]],"g":"06f0eeadb8.webp"},
@@ -219,7 +220,9 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"Xexeli HPI • Mercedes Sprinter","c":[["xexelihpi"]],"g":"a762fda4cc.webp"},
   {"n":"Equaris","c":[["equaris"]]},
   {"n":"Grandmount","c":[["grandmount"]]},
-  {"n":"Montarak","c":[["montarak"]]}]},
+  {"n":"Montarak","c":[["montarak"]]},
+  {"n":"Baller ST-D","c":[["baller8"]],"g":"074785da37.webp"},
+  {"n":"Baller LE LWB","c":[["baller6"]],"g":"83ff20e24a.webp"}]},
 {"s":"veiculos/motocicletas-exclusivos","t":"Motocicletas - Exclusivos","p":"veiculos","d":"Categoria com os veículos vendidos de forma exclusiva para os jogadores.","i":[
   {"n":"Slackerz CafeRacer","c":[["caferacer"]],"g":"54e0997d2c.webp"},
   {"n":"Altezza • Ducati Streetfighter","c":[["altezza"]],"g":"440f0f3298.webp"},
