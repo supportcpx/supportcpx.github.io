@@ -47,12 +47,6 @@ const trabalho = () => montar({ campos: [ { ...ID, ob: 1 }, NOME, { ...DISC, ob:
       ? `${saudacao()}! Notamos que você estava trabalhando de ${v.prof.toLowerCase()} com ${o} fora do padrão, por isso registramos uma advertência. ${v.erro === 'extra' && EXTRA[v.prof] ? `Para esse serviço, é necessário usar o ${EXTRA[v.prof][1]}.` : `Pedimos que crie um uniforme condizente com a característica do seu trabalho atual. Contamos com sua criatividade!${v.erro === 'ambos' && EXTRA[v.prof] ? ` Lembrando que, para esse serviço, é necessário usar o ${EXTRA[v.prof][1]}.` : ''}`}\nPróxima infração com seu ID, uma punição entrará em vigor.`
       : `${saudacao()}! Esta é a sua 2ª advertência por ${o} fora do padrão no trabalho de ${v.prof.toLowerCase()}. Com isso, você receberá uma punição de 24 horas, aplicada por ${v.staff} ${quando(v)}.`; } } ] }).tela;
 
-// ---------- Punição por nome ----------
-const nomeRuim = () => montar({ campos: [{ ...DISC, ob: 1 }, { ...ID, ob: 1 }, { ...NOME, ob: 1, r: 'Nome atual do personagem', cheio: 1 }],
-  saidas: [ { t: 'Registro da punição', f: v => linhas([['ID Discord', mencao(v.discord)], ['ID e Nome do Personagem', pessoa(v)], ['Motivo', 'Nome inadequado'], ['Punição', 'Banido até alterar o nome']]) },
-    { t: 'Resumo em uma linha', f: v => `${mencao(v.discord)} - ${pessoa(v)} - Banido até alterar o nome - Nome inadequado` },
-    { t: 'Mensagem para o jogador', f: () => `${saudacao()}! Seu acesso ao COMPLEXO GG está suspenso porque o nome do seu personagem não segue as regras.\n\nO nome precisa ser um que pudesse ser registrado em cartório, com nome e sobrenome e iniciais maiúsculas. Exemplo: João Silva.\n\nNão são aceitos: duplo sentido, apelidos, diminutivos, nomes inventados, símbolos, números ou letras repetidas.\n\nPara voltar a jogar, fale com alguém da equipe de suporte e faça a troca do nome.\n\nEquipe de Suporte - COMPLEXO GG` } ] }).tela;
-
 // ---------- Troca de nome ----------
 const troca = () => montar({ campos: [{ k: 'trat', r: 'Tratamento', op: [['o', 'o'], ['a', 'a']] }, { k: 'staff', r: 'Quem vai atender', p: 'Nome da staff', ob: 1 }, { k: 'd1', r: 'De (opcional)', tipo: 'date' }, { k: 'd2', r: 'Até (opcional)', tipo: 'date', dica: 'Sem datas, o texto usa hoje e amanhã.' }],
   saidas: [{ t: 'Convite para a troca', f: v => { const h0 = new Date(), a = new Date(h0.getFullYear(), h0.getMonth(), h0.getDate() + 1); if (v.d1 && v.d2 && v.d2 < v.d1) return '';
@@ -114,7 +108,6 @@ const entrevista = () => {
 return [
   { s: 'entrevista', t: 'Entrevista', ic: 'mic', d: 'Aprove, reprove e guarde as fichas', tela: entrevista },
   { s: 'punicao-trabalho', t: 'Punição de trabalho', ic: 'shield-alert', d: 'Advertência por uniforme, veículo ou arma', tela: trabalho },
-  { s: 'punicao-nome', t: 'Punição por nome', ic: 'user-x', d: 'Registro e mensagem de nome inadequado', tela: nomeRuim },
   { s: 'troca-nome', t: 'Troca de nome', ic: 'calendar-clock', d: 'Convite com data para trocar o nome', tela: troca },
   { s: 'verificar-perfil', t: 'Verificar perfil', ic: 'user-check', d: 'Lista de menções com o motivo', tela: perfil },
   { s: 'relatorios', t: 'Relatórios', ic: 'file-text', d: 'Sete modelos prontos para copiar', tela: relatorios } ];
