@@ -94,7 +94,7 @@ h1{font-weight:400;font-size:clamp(28px,4vw,40px);letter-spacing:-.03em;line-hei
 .pil{font-size:12.5px;font-weight:600;border-radius:999px;padding:3px 11px;background:var(--rebaixo);color:var(--erro)}.pil.ok{background:var(--ok-s);color:var(--ok)}
 .nota{color:var(--t3);font-size:13.5px;margin-top:14px}
 .perfil{display:grid;grid-template-columns:1fr 1fr 44px;gap:10px;margin-bottom:10px}.perfil .redondo{width:44px;height:44px}
-footer{color:var(--t3);font-size:13.5px;margin-top:44px;padding-top:18px;border-top:1px solid var(--linha)}footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 8px}footer a{display:inline-flex;align-items:center;gap:3px;color:var(--t1);font-weight:600;padding:4px 0}footer a:hover{text-decoration:underline;text-underline-offset:3px}footer .ic{width:14px;height:14px}
+footer{color:var(--t3);font-size:13.5px;margin-top:44px;padding-top:18px;border-top:1px solid var(--linha)}footer{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 6px}footer a{display:inline-flex;align-items:center;gap:3px;color:var(--t1);font-weight:600;padding:4px 0}footer a:hover{text-decoration:underline;text-underline-offset:3px}footer .ic{width:14px;height:14px}
 .aviso{position:fixed;left:50%;bottom:26px;transform:translate(-50%,24px);background:var(--acao);color:var(--acao-t);padding:11px 20px;border-radius:999px;font-weight:600;font-size:14px;opacity:0;pointer-events:none;transition:.18s;z-index:60;max-width:90vw;text-align:center}
 .aviso.on{opacity:1;transform:translate(-50%,0)}
 dialog{margin:auto;border:1px solid var(--linha);border-radius:24px;background:var(--sup);color:var(--t1);padding:14px;max-width:min(94vw,1100px)}dialog::backdrop{background:rgba(0,0,0,.7)}
