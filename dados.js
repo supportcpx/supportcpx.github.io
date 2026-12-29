@@ -96,7 +96,9 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"FBI 2","c":[["fbi2"]],"g":"976fcbc80e.webp"}]},
 {"s":"veiculos/helicoptero-viaturas","t":"Helicóptero - Viaturas","p":"veiculos","d":"Categoria com as viaturas adquiridas na concessionária, em caixas ou exclusivas.","i":[
   {"n":"AS350 GAEP","c":[["as350policial"]],"g":"377820e9c2.webp"},
+  {"n":"B412","c":[["B412"]],"g":"579d277a65.webp"},
   {"n":"Huey","c":[["hueycpx"]],"g":"770925f32f.webp"},
+  {"n":"Kombotero","c":[["kombotero"]],"g":"ffda254788.webp"},
   {"n":"Little Bird GAEP","c":[["littlebird"]],"g":"0832b9e1e9.webp"}]},
 {"s":"veiculos/motocicletas-viaturas","t":"Motocicletas - Viaturas","p":"veiculos","d":"Categoria com as viaturas adquiridas na concessionária, em caixas ou exclusivas.","i":[
   {"n":"Slackerz Cuz101 CPXFest","c":[["cuz101"]],"g":"9e053279d8.webp"},
