@@ -120,7 +120,8 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"Plenut Croster R2 VTR","c":[["plenutcrosterr2"]]},
   {"n":"Flashbang 2 VTR","c":[["flashbang2r"]],"g":"30c1f08543.webp"},
   {"n":"Slackerz SLCKZ900 SE VTR","c":[["slckz900ser"]],"g":"2d41546f06.webp"},
-  {"n":"Dorado VTR","c":[["poldoradocpx"]],"g":"8147754773.webp"}]},
+  {"n":"Dorado VTR","c":[["poldoradocpx"]],"g":"8147754773.webp"},
+  {"n":"Eddy VTR","c":[["eddyr"]],"g":"2312f6549d.webp"}]},
 {"s":"veiculos/helicoptero-viaturas","t":"Helicóptero - Viaturas","p":"veiculos","d":"Categoria com as viaturas adquiridas na concessionária, em caixas ou exclusivas.","i":[
   {"n":"AS350 GAEP","c":[["as350policial"]],"g":"377820e9c2.webp"},
   {"n":"B412","c":[["B412"]],"g":"579d277a65.webp"},
