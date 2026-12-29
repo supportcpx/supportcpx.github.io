@@ -80,6 +80,7 @@ h1{font-weight:400;font-size:clamp(28px,4vw,40px);letter-spacing:-.03em;line-hei
 .campo>span{font-size:13.5px;font-weight:500;color:var(--t2)}
 .campo input,.campo select,.campo textarea{width:100%;min-height:44px;background:var(--fundo);border:1px solid var(--linha-f);border-radius:12px;padding:9px 13px;font-size:15px}
 .campo textarea{min-height:92px;resize:vertical}
+.campo select{appearance:none;-webkit-appearance:none;padding-right:42px;cursor:pointer;background-image:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%238b92a1%27 stroke-width=%272.5%27 stroke-linecap=%27round%27 stroke-linejoin=%27round%27%3E%3Cpath d=%27m6 9 6 6 6-6%27/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;background-size:16px}
 .campo :is(input,select,textarea):focus{outline:2px solid var(--marca);outline-offset:0;border-color:transparent}
 .campo small{color:var(--t3);font-size:12.5px}.campo .erro{color:var(--erro)}
 .saida{border:1px solid var(--linha);border-radius:16px;margin-bottom:14px;overflow:hidden}
