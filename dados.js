@@ -120,6 +120,10 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"Slackerz 190 B3T4","c":[["190b3t4"]],"g":"8cc6c24161.webp"}]},
 {"s":"veiculos/motocicletas-exclusivos","t":"Motocicletas - Exclusivos","p":"veiculos","d":"Categoria com os veículos vendidos de forma exclusiva para os jogadores.","i":[
   {"n":"Slackerz CafeRacer","c":[["caferacer"]],"g":"54e0997d2c.webp"}]},
+{"s":"veiculos/carros-permanentes","t":"Carros - Permanentes","p":"veiculos","d":"Categoria com os veículos permanentes.","i":[
+  {"n":"Improve4 • Mitsubishi Lancer Evolution X","c":[["improve4"]],"g":"05d456de39.webp"},
+  {"n":"Improve4 Polícia Militar • Mitsubishi Lancer Evolution X","c":[["improve4r"]],"g":"04231e174a.webp"},
+  {"n":"ImproveSE • Mitsubishi Lancer Evolution IX","c":[["improvese"]],"g":"5d9e6f6dca.webp"}]},
 {"s":"premium","t":"Premium","p":"","ic":"crown","cv":"c03b1a341c.webp","i":[]},
 {"s":"premium/pulseiras","t":"Pulseiras","p":"premium","i":[
   {"n":"Pulseira Musicfy • 30 dias","c":[["musicfy"]],"g":"bc9ffa0a66.webp"},
