@@ -35,7 +35,7 @@ const cartao = (x, onde) => { const { i } = x, k = i.n.indexOf('•');
     h('div', { class: 'img' }, i.g ? h('img', { src: 'img/' + i.g, alt: '', loading: 'lazy', decoding: 'async' }) : ic('camera')),
     h('div', { class: 'tx' }, h('h3', {}, k > 0 ? [i.n.slice(0, k).trim(), h('span', {}, ' · ' + i.n.slice(k + 1).trim())] : i.n),
       i.o && h('p', {}, i.o), onde && h('a', { class: 'de', href: '#/' + x.c.s }, x.onde),
-      i.c.map(c => c[0] === 'PACKED_' + i.c[0][0] ? botaoCod(c[0], c[1]) : [c[1] && h('div', { class: 'rot' }, c[1]), botaoCod(c[0])]),
+      i.c.map(c => c !== i.c[0] && c[0].startsWith('PACKED_' + i.c[0][0]) ? botaoCod(c[0], c[1]) : [c[1] && h('div', { class: 'rot' }, c[1]), botaoCod(c[0])]),
       i.f && h('button', { class: 'ver', type: 'button', onclick: () => abrirFoto(i) }, ic('eye'), 'Ver foto do interior'))); };
 const abrirFoto = i => { const d = $('#foto'); d.querySelector('p').textContent = i.n; d.querySelector('img').src = 'img/' + i.f; d.querySelector('img').alt = i.n; d.showModal(); };
 $('#foto').addEventListener('click', e => { if (e.target.id === 'foto') e.target.close(); });
