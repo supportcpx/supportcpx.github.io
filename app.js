@@ -34,11 +34,15 @@ const cartao = (x, onde) => { const { i } = x, k = i.n.indexOf('•');
   return h('article', { class: 'item' },
     h('div', { class: 'img' }, i.g ? h('img', { src: 'img/' + i.g, alt: '', loading: 'lazy', decoding: 'async' }) : ic('camera')),
     h('div', { class: 'tx' }, h('h3', {}, k > 0 ? [i.n.slice(0, k).trim(), h('span', {}, ' · ' + i.n.slice(k + 1).trim())] : i.n),
-      i.o && h('p', {}, i.o), onde && h('a', { class: 'de', href: '#/' + x.c.s }, x.onde),
-      i.c.map(c => c !== i.c[0] && c[0].startsWith('PACKED_' + i.c[0][0]) ? botaoCod(c[0], c[1]) : [c[1] && h('div', { class: 'rot' }, c[1]), botaoCod(c[0])]),
+      !i.b && i.o && h('p', {}, i.o), onde && h('a', { class: 'de', href: '#/' + x.c.s }, x.onde),
+      (i.b ? [botaoCod(i.c[0][0])] : i.c.map(c => c !== i.c[0] && c[0].startsWith('PACKED_' + i.c[0][0]) ? botaoCod(c[0], c[1]) : [c[1] && h('div', { class: 'rot' }, c[1]), botaoCod(c[0])])),
+      i.b && h('button', { class: 'ver', type: 'button', onclick: () => abrirMais(i) }, ic('eye'), i.b),
       i.f && h('button', { class: 'ver', type: 'button', onclick: () => abrirFoto(i) }, ic('eye'), 'Ver foto do interior'))); };
 const abrirFoto = i => { const d = $('#foto'); d.querySelector('p').textContent = i.n; d.querySelector('img').src = 'img/' + i.f; d.querySelector('img').alt = i.n; d.showModal(); };
-$('#foto').addEventListener('click', e => { if (e.target.id === 'foto') e.target.close(); });
+// item com botão (campo b): o card mostra só o 1º código; a janela traz todas as versões e o texto
+const abrirMais = i => { const d = $('#mais'); d.querySelector('p').textContent = i.n;
+  d.querySelector('.corpo').replaceChildren(...[i.o && h('p', { class: 'txt' }, i.o), ...i.c.map(c => [c[1] && h('div', { class: 'rot' }, c[1]), botaoCod(c[0])])].flat().filter(Boolean)); d.showModal(); };
+for (const id of ['foto', 'mais']) $('#' + id).addEventListener('click', e => { if (e.target.id === id) e.target.close(); });
 const vazio = t => h('div', { class: 'vazio' }, ic('inbox'), h('p', {}, t));
 const lista = (l, onde, passo = 60) => { const box = h('div'), g = h('div', { class: 'itens' }); let n = 0;
   const bt = h('button', { class: 'btn mais', type: 'button', onclick: () => mais() });
