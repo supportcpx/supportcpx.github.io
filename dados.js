@@ -107,6 +107,7 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"Pianure Traccia R","c":[["tracciar"]],"g":"c77c04c8b5.webp"},
   {"n":"Blazer 2","c":[["blazer"]],"g":"51708907a8.webp"},
   {"n":"Slackerz Desert 660 VTR","c":[["desertr"]],"g":"f9ce4539cd.webp"},
+  {"n":"Slackerz Desert SE VTR","c":[["desertser"]]},
   {"n":"Slackerz X-TREM 300 VTR","c":[["xtremr"]],"g":"38c880e3fe.webp"}]},
 {"s":"veiculos/carros-exclusivos","t":"Carros - Exclusivos","p":"veiculos","d":"Categoria com os veículos vendidos de forma exclusiva para os jogadores.","i":[
   {"n":"Slackerz SLCKZ900 • Mercedes GLE","c":[["slckz900"]],"g":"fe2c938a5c.webp"},
@@ -190,6 +191,7 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"Altezza • Ducati Streetfighter","c":[["altezza"]],"g":"440f0f3298.webp"},
   {"n":"Slackerz CPX 160 • Honda PCX","c":[["cpx160"]],"g":"4873c1de63.webp"},
   {"n":"Slackerz Desert 660 • Yamaha XT 660","c":[["desert"]],"g":"0ba2fae855.webp"},
+  {"n":"Slackerz Desert SE • Yamaha XT 660","c":[["desertse"]],"g":"fcbd30652d.webp"},
   {"n":"Mini Desert • Yamaha XT 660","c":[["minidesert"]],"g":"0ca6fcab4c.webp"},
   {"n":"Slackerz Hurricane • Honda Hornet","c":[["hurricane"]],"g":"5c6daa552c.webp"},
   {"n":"Slackerz X-TREM 300 • Honda XRE 300","c":[["xtrem"]],"g":"fa0d28b4f0.webp"},
