@@ -5,7 +5,8 @@ const ddmm = d => d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digi
 const dia = v => { const [a, m, d] = v.split('-').map(Number); return new Date(a, m - 1, d); };
 const br = v => v ? v.split('-').reverse().join('/') : '';
 const mencao = id => id ? `${id} | <@${id}>` : '';
-const linhas = l => l.map(([k, v]) => `**${k}:** ${v || ''}`.trimEnd()).join('\n');
+// ID já mencionado antes no mesmo texto sai só como número
+const linhas = l => { const vistos = new Set(); return l.map(([k, v]) => { const m = /^(\d+) \| <@\1>$/.exec(v || ''); if (m) { if (vistos.has(m[1])) v = m[1]; else vistos.add(m[1]); } return `**${k}:** ${v || ''}`.trimEnd(); }).join('\n'); };
 const pessoa = v => [v.id, v.nome].filter(Boolean).join(' - ');
 
 const ID = { k: 'id', r: 'ID do personagem', p: '1234', num: 1 }, NOME = { k: 'nome', r: 'Nome do personagem', p: 'João Silva' },
