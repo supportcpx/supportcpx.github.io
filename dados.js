@@ -123,7 +123,7 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"Pianure Traccia R","c":[["tracciar"]],"g":"c77c04c8b5.webp"},
   {"n":"Blazer 2","c":[["blazer"]],"g":"51708907a8.webp"},
   {"n":"Slackerz Desert 660 VTR","c":[["desertr"]],"g":"bf2acd77b3.webp"},
-  {"n":"Slackerz Desert SE VTR","c":[["desertser"]]},
+  {"n":"Slackerz Desert SE VTR","c":[["desertser"]],"g":"b4504d0977.webp"},
   {"n":"Slackerz X-TREM 300 VTR","c":[["xtremr"]],"g":"38c880e3fe.webp"}]},
 {"s":"veiculos/carros-exclusivos","t":"Carros - Exclusivos","p":"veiculos","d":"Categoria com os veículos vendidos de forma exclusiva para os jogadores.","i":[
   {"n":"Slackerz SLCKZ900 • Mercedes GLE","c":[["slckz900"]],"g":"fe2c938a5c.webp"},
