@@ -103,12 +103,13 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
 {"s":"veiculos/motocicletas-viaturas","t":"Motocicletas - Viaturas","p":"veiculos","d":"Categoria com as viaturas adquiridas na concessionária, em caixas ou exclusivas.","i":[
   {"n":"Slackerz Cuz101 CPXFest","c":[["cuz101"]],"g":"9e053279d8.webp"},
   {"n":"Slackerz Trojan 1200 VTR","c":[["trojanr"]],"g":"a9c46b9b71.webp"},
+  {"n":"Slackerz Trojan GTR VTR","c":[["trojangtr"]],"g":"4d0c077e75.webp"},
   {"n":"Slackerz F900WS","c":[["f900ws"]],"g":"be97ae289f.webp"},
   {"n":"Avate F1200WSR","c":[["F1200WSr"]],"g":"c25189339d.webp"},
   {"n":"Hane SB650NR","c":[["sb650nr"]],"g":"be9b4eeaf5.webp"},
   {"n":"Pianure Traccia R","c":[["tracciar"]],"g":"c77c04c8b5.webp"},
   {"n":"Blazer 2","c":[["blazer"]],"g":"51708907a8.webp"},
-  {"n":"Slackerz Desert 660 VTR","c":[["desertr"]],"g":"d01b159b68.webp"},
+  {"n":"Slackerz Desert 660 VTR","c":[["desertr"]],"g":"bf2acd77b3.webp"},
   {"n":"Slackerz Desert SE VTR","c":[["desertser"]]},
   {"n":"Slackerz X-TREM 300 VTR","c":[["xtremr"]],"g":"38c880e3fe.webp"}]},
 {"s":"veiculos/carros-exclusivos","t":"Carros - Exclusivos","p":"veiculos","d":"Categoria com os veículos vendidos de forma exclusiva para os jogadores.","i":[
