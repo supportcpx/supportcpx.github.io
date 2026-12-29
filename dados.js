@@ -959,7 +959,7 @@ window.DADOS={capa:"cc4a0efb65.webp",cats:[
   {"n":"RTX","c":[["rtx"]],"g":"8bbdd3cd75.webp"},
   {"n":"Trihexalin","c":[["trihexalin"]],"g":"db8a6a810a.webp"},
   {"n":"Tadala","c":[["tadala"]],"g":"9af3d8c964.webp"},
-  {"n":"Aquablitz 25%","c":[["aquablitz_25"]],"g":"c4fbda20bb.webp"},
+  {"n":"Aquablitz","c":[["aquablitz_25","25%"],["aquablitz_50","50%"],["aquablitz_75","75%"],["aquablitz_100","100%"]],"g":"c4fbda20bb.webp"},
   {"n":"Ketamina","c":[["ketamine"]],"g":"781eb7c795.webp"},
   {"n":"K9","c":[["K9"]],"g":"eab0e36857.webp"},
   {"n":"Balão","c":[["balao"]],"g":"8307d0bb6b.webp"},
